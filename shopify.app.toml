@@ -1,0 +1,30 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+
+name = "a7-app"
+client_id = "ed924eeb4906c42533dc11aa59f2c708"
+
+application_url = "https://a7-shopify-elquu4y2v-a777s-projects-782e589e.vercel.app"
+embedded = true
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products,read_products,write_orders,read_orders"
+
+[auth]
+redirect_urls = [
+  "https://a7-shopify-elquu4y2v-a777s-projects-782e589e.vercel.app/auth/callback",
+  "https://a7-shopify-elquu4y2v-a777s-projects-782e589e.vercel.app/auth/shopify/callback",
+  "https://a7-shopify-elquu4y2v-a777s-projects-782e589e.vercel.app/api/auth/callback",
+  "https://a7-shopify-elquu4y2v-a777s-projects-782e589e.vercel.app/auth/shopify"
+]
+
+[webhooks]
+api_version = "2023-10"
+
+[pos]
+embedded = false
+
+[build]
+include_config_on_deploy = true
+
